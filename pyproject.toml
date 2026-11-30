@@ -1,0 +1,24 @@
+[project]
+name = "lynx-hare-sindy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "hayden guo", email = "whiteboarddit@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "pysindy>=2.1.0",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+lynx-hare-sindy = "lynx_hare_sindy:main"
+
+[build-system]
+requires = ["uv_build>=0.12.24,<0.13.0"]
+build-backend = "uv_build"
