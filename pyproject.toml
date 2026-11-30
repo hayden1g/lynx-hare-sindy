@@ -1,7 +1,7 @@
 [project]
 name = "lynx-hare-sindy"
 version = "0.1.0"
-description = "Add your description here"
+description = "Testing how robust SINDy model discovery is on the Hudson's Bay lynx–hare data"
 readme = "README.md"
 authors = [
     { name = "hayden guo", email = "whiteboarddit@gmail.com" }
