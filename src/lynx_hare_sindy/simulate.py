@@ -23,3 +23,8 @@ def simulate_lv(t_end, n_points, start=(10.0, 5.0), params=TRUE_PARAMS):
         atol=1e-10,
     )
     return t, sol.y.T
+
+def add_noise(X, noise_level, seed):
+    rng = np.random.default_rng(seed)
+    spread = X.std(axis=0)
+    return X + noise_level * spread * rng.standard_normal(X.shape)
