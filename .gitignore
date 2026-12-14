@@ -5,6 +5,8 @@ build/
 dist/
 wheels/
 *.egg-info
+notebooks/scratch*
 
 # Virtual environments
 .venv
+.ipynb_checkpoints/
